@@ -1,0 +1,228 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#"
+     xml:base="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:dance="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#"
+     xmlns:schema="http://schema.org/">
+    <owl:Ontology rdf:about="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#choreographer -->
+
+    <owl:ObjectProperty rdf:about="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#choreographer">
+        <rdfs:subPropertyOf rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#creator"/>
+        <rdfs:domain rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Ballet"/>
+        <rdfs:range rdf:resource="https://schema.org/Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#composer -->
+
+    <owl:ObjectProperty rdf:about="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#composer">
+        <rdfs:domain rdf:resource="https://schema.org/MusicComposition"/>
+        <rdfs:range rdf:resource="https://schema.org/Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#creator -->
+
+    <owl:ObjectProperty rdf:about="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#creator"/>
+    
+
+
+    <!-- https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#hasPremiere -->
+
+    <owl:ObjectProperty rdf:about="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#hasPremiere">
+        <owl:inverseOf rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#workPerformed"/>
+        <rdfs:domain rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Ballet"/>
+        <rdfs:range rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Premiere"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#isBasedOn -->
+
+    <owl:ObjectProperty rdf:about="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#isBasedOn">
+        <rdfs:domain rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Ballet"/>
+        <rdfs:range rdf:resource="https://schema.org/CreativeWork"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#isRevisionOf -->
+
+    <owl:ObjectProperty rdf:about="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#isRevisionOf">
+        <rdfs:domain rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Ballet"/>
+        <rdfs:range rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Ballet"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#location -->
+
+    <owl:ObjectProperty rdf:about="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#location">
+        <rdfs:domain rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Premiere"/>
+        <rdfs:range rdf:resource="https://schema.org/PerformingArtsTheater"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#music -->
+
+    <owl:ObjectProperty rdf:about="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#music">
+        <rdfs:domain rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Ballet"/>
+        <rdfs:range rdf:resource="https://schema.org/MusicComposition"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#workPerformed -->
+
+    <owl:ObjectProperty rdf:about="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#workPerformed">
+        <rdfs:domain rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Premiere"/>
+        <rdfs:range rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Ballet"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://schema.org/name -->
+
+    <owl:DatatypeProperty rdf:about="https://schema.org/name">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://schema.org/startDate -->
+
+    <owl:DatatypeProperty rdf:about="https://schema.org/startDate">
+        <rdfs:domain rdf:resource="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Premiere"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Ballet -->
+
+    <owl:Class rdf:about="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Ballet">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+    </owl:Class>
+    
+
+
+    <!-- https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Premiere -->
+
+    <owl:Class rdf:about="https://rbellav.github.io/ballet-linked-data/ontology/dance.owl#Premiere">
+        <rdfs:subClassOf rdf:resource="https://schema.org/PerformingArtsEvent"/>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CreativeWork -->
+
+    <owl:Class rdf:about="https://schema.org/CreativeWork"/>
+    
+
+
+    <!-- https://schema.org/Event -->
+
+    <owl:Class rdf:about="https://schema.org/Event"/>
+    
+
+
+    <!-- https://schema.org/MusicComposition -->
+
+    <owl:Class rdf:about="https://schema.org/MusicComposition">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PerformingArtsEvent -->
+
+    <owl:Class rdf:about="https://schema.org/PerformingArtsEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PerformingArtsTheater -->
+
+    <owl:Class rdf:about="https://schema.org/PerformingArtsTheater">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Place"/>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Person -->
+
+    <owl:Class rdf:about="https://schema.org/Person"/>
+    
+
+
+    <!-- https://schema.org/Place -->
+
+    <owl:Class rdf:about="https://schema.org/Place"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
